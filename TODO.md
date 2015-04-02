@@ -4,7 +4,7 @@
 4. ~~Create **@HotConfigurationHook**~~
 5. ~~Split **@HotConfigurationHook** into **@HotConfigurationHookBefore** and **@HotConfigurationHookAfter**~~
 6. ~~Manage hooks priority~~
-7. Unit tests 
+7. _Unit tests_ 
 8. ~~Choose a licence~~
 9. Transform project into clean and cool **Maven** library (v1.0.0)
 10. Create home page with installation doc
