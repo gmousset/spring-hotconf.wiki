@@ -9,4 +9,5 @@
 9. Transform project into clean and cool **Maven** library (v1.0.0)
 10. Create home page with installation doc
 11. Push to **Central**
-12. Add new items to the list
+12. Replace static converters management by dynamic registering.
+13. Add new items to the list
