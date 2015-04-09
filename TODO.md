@@ -7,7 +7,7 @@
 7. ~~_Unit tests_ + Quality (CS, PMD)~~
 8. ~~Choose a licence~~
 9. Transform project into clean and cool **Maven** library (v1.0.0)
-10. Create home page with installation doc
+10. ~~Create home page with installation doc~~
 11. Push to **Central**
 12. Replace static converters management by dynamic registering.
 13. Add new items to the list
