@@ -81,4 +81,13 @@ Example:
 
 #### Hooks ####
 
-// TODO
+A hook method can be called before or after a property value modification.
+Any method without parameter can be a hook if you annotate it with `@HotConfigurationHookBefore` or `@HotConfigurationHookAfter`.
+
+Example:
+
+	@HotConfigurationHookBefore(value = "int.min", priority = 4)
+		public void hookBeforeForIntMinPrio4() {
+		this.hooksProof.add("4");
+	}
+#### Hot configuration ####
