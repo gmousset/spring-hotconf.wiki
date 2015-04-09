@@ -81,13 +81,43 @@ Example:
 
 #### Hooks ####
 
+##### Before/After hooks #####
+
 A hook method can be called before or after a property value modification.
 Any method without parameter can be a hook if you annotate it with `@HotConfigurationHookBefore` or `@HotConfigurationHookAfter`.
 
 Example:
 
-	@HotConfigurationHookBefore(value = "int.min", priority = 4)
-		public void hookBeforeForIntMinPrio4() {
-		this.hooksProof.add("4");
+	@HotConfigurationHookBefore(value = "prop.email")
+	public void hookBeforeForPropEmail() {
+		makeSomeTreatementsBeforeUpdate();
 	}
+	
+	@HotConfigurationHookAfter(value = "prop.email")
+	public void hookBeforeForPropEmail() {
+		makeSomeTreatementsAfterUpdate();
+	}
+
+##### Priority #####
+
+Many hooks methods can be executed on the same property update.
+To control the execution order, you can set a priority.
+The highest priorized hook is executed firstly.
+
+	@HotConfigurationHookAfter(value = "prop.email", priority = 3)
+	public void hookBeforeForPropEmailProp3() {
+		// ...
+	}
+
+	@HotConfigurationHookAfter(value = "prop.email", priority = 2)
+	public void hookBeforeForPropEmailProp2() {
+		// ...
+	}
+
+	@HotConfigurationHookAfter(value = "prop.email", priority = 1)
+	public void hookBeforeForPropEmailProp1() {
+		// ...
+	}
+	
+
 #### Hot configuration ####
