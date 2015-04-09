@@ -6,8 +6,10 @@
 6. ~~Manage hooks priority~~
 7. ~~_Unit tests_ + Quality (CS, PMD)~~
 8. ~~Choose a licence~~
-9. Transform project into clean and cool **Maven** library (v1.0.0)
+9. ~~Transform project into clean and cool **Maven** library (v1.0.0)~~
 10. ~~Create home page with installation doc~~
-11. Push to **Central**
-12. Replace static converters management by dynamic registering.
-13. Add new items to the list
+11. Replace static converters management by dynamic registering.
+12. Tag 1.0.0
+13. Push to **Central**
+14. Start 1.0.1
+15. Add new items to the list
