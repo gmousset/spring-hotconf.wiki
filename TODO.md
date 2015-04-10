@@ -8,6 +8,7 @@
 8. ~~Choose a licence~~
 9. ~~Transform project into clean and cool **Maven** library (v1.0.0)~~
 10. ~~Create home page with installation doc~~
+11. Make configurable property thread-safe
 11. Replace static converters management by dynamic registering.
 12. Tag 1.0.0
 13. Push to **Central**
